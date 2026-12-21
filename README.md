@@ -17,6 +17,8 @@ npm install --global yarn@1.22.22
 yarn install --frozen-lockfile
 ```
 
+The direct `@img/sharp-libvips-linux-x64` dependency must match the version required by Sharp. Renovate does not update it independently; check and update the pin when Sharp changes.
+
 After the initial setup, start the development server with:
 
 ```bash
