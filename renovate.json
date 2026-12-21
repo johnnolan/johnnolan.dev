@@ -9,5 +9,11 @@
     ],
     "lockFileMaintenance": {
         "enabled": true
-    }
+    },
+    "packageRules": [
+        {
+            "matchPackageNames": ["@img/sharp-libvips-linux-x64"],
+            "enabled": false
+        }
+    ]
 }
